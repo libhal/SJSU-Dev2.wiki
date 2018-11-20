@@ -27,7 +27,7 @@ The preferred method of creating tasks for FreeRTOS for internal libraries will 
 Task objects must have static storage: declared static as apart of a class, function or is declared global. Cannot be declared on the stack.
 
 Continous Integration System: Added auto generated documentation
-------------------------------------------------------------------=
+------------------------------------------------------------------
 Now, everytime we update master, the code and its comments will be evaluated and documentation with a clean bootstrap UI will be generated. 
 
 See it here: https://kammce.github.io/SJSU-Dev2/documentation/api/html/
